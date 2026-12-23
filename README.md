@@ -207,7 +207,7 @@ Full-Stack Software Developer | AI & Web Application Developer
 
 - GitHub: [@daveontrack](https://github.com/daveontrack)
 - Portfolio: [dawitmengesha.netlify.app](https://dawitmengesha.netlify.app/)
-- Project: [AI-RECIPE](https://github.com/daveontrack/AI-RECIPE)
+- Project: [AI-RECIPE](dawitberiso406@gmail.com)
 
 ---
 
